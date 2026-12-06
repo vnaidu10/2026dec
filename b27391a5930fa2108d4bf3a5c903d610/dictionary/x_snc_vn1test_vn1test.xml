@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="23c35da5930fa2108d4bf3a5c903d699" label="vn1test" max_length="40" name="x_snc_vn1test_vn1test" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="B" max_length="40" name="b" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="A" max_length="40" name="a" type="string"/>
+        <index name="index">
+            <element name="a"/>
+            <element name="sys_created_by"/>
+        </index>
+    </element>
+</database>

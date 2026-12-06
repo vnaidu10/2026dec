@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_index">
+    <sys_index action="INSERT_OR_UPDATE">
+        <access_method>btree</access_method>
+        <col_name_string>a,sys_created_by</col_name_string>
+        <index_col_name>ccd39da5930fa2108d4bf3a5c903d6be,37c39da5930fa2108d4bf3a5c903d62e<sys_dictionary element="a" name="x_snc_vn1test_vn1test">ccd39da5930fa2108d4bf3a5c903d6be</sys_dictionary>
+            <sys_dictionary element="sys_created_by" name="x_snc_vn1test_vn1test">37c39da5930fa2108d4bf3a5c903d62e</sys_dictionary>
+        </index_col_name>
+        <logical_table_name>x_snc_vn1test_vn1test</logical_table_name>
+        <sys_class_name>sys_index</sys_class_name>
+        <sys_created_by>system</sys_created_by>
+        <sys_created_on>2025-07-30 00:38:04</sys_created_on>
+        <sys_id>6e09f1a99383e210aa87f83d4803d642</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_vn1test_vn1test</sys_name>
+        <sys_package display_value="vn1test" source="x_snc_vn1test">b27391a5930fa2108d4bf3a5c903d610</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="vn1test">b27391a5930fa2108d4bf3a5c903d610</sys_scope>
+        <sys_update_name>sys_index_x_snc_vn1test_vn1test_a_sys_created_by</sys_update_name>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2025-07-30 00:38:04</sys_updated_on>
+        <table display_value="vn1test" name="x_snc_vn1test_vn1test">23c35da5930fa2108d4bf3a5c903d699</table>
+        <unique_index>false</unique_index>
+    </sys_index>
+</record_update>
